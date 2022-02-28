@@ -5,8 +5,6 @@ excerpt_separator: <!--more-->
 tags: portfolio
 
 ---
-![Main Menu](\images\CastleSiege\CastleSiegeLogo.PNG)
-
 # Why I Made This
 
 ![boss bombs](/gifs/CastleSiege/boss-bombs.gif)

@@ -5,9 +5,9 @@ excerpt_separator: <!--more-->
 tags: portfolio
 
 ---
-![deathxp](\gifs\PRLS\deathxp.gif)
-
 # Why did I make this?
+
+![deathxp](\gifs\PRLS\deathxp.gif)
 
 There were two goals that I wanted to achieve in making this game. The first was understanding what goes into creating video games. The second goal was to create a turn-based RPG that I could share with friends. This game idea was a mashup of deck builder, rogue-lite, and JRPG genres. Thematically, I wanted the player to experiment, push their limits, and learn that failure can inevitably lead to success.
 
@@ -15,6 +15,7 @@ I used RPG Maker MZ (RMMZ) because it was simple to learn, used javascript for t
 
 Project Roguelite Strategy (PRLS) was completed over 1 month, April-May 2021.
 
+<!--more-->
 # What I did
 
 - I designed and created 3 worlds for the player to explore. 1 Hub for the party setup. 1 Tutorial dungeon with 1 miniboss and 1 major boss. 1 complete Volcano dungeon with 3 minibosses and 1 major boss.

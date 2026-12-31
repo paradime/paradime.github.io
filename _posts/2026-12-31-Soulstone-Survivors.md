@@ -8,6 +8,8 @@ excerpt_separator: <!--more-->
 
 Soulstone Survivors can make 10, 20, or 40 minutes feel like nothing. It’s a time waster in the most hypnotic sense: you start a run, start dodging, start building, and suddenly you’ve lost the evening.
 
+<!--more-->
+
 I’d call it a real-time strategy RPG. Not in the base-building, unit-commanding sense, but in a very literal one. Your account is the **RPG**, your build is the **strategy**, and the moment-to-moment survival is the **real time**.
 
 ## The RPG: Your Account
